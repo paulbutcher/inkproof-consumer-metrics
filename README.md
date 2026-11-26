@@ -14,10 +14,10 @@ The theorems in `API.lock` state what each of these computes.
 
 ## Using it
 
-Require it at the current release, v0.1.1:
+Require it at the latest release tag (see [CHANGELOG.md](CHANGELOG.md)), in place of vX.Y.Z:
 
 ```lean
-require «inkproof-consumer-metrics» from git "https://github.com/paulbutcher/inkproof-consumer-metrics" @ "v0.1.1"
+require «inkproof-consumer-metrics» from git "https://github.com/paulbutcher/inkproof-consumer-metrics" @ "vX.Y.Z"
 ```
 
 `lake build` builds it and its proofs; `lake test` runs the tests.
