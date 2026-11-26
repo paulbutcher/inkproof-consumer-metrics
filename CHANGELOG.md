@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.3]
+
+- README require example uses vX.Y.Z.
+
 ## [0.1.2]
 
 - README lists what the library does.
